@@ -1,5 +1,11 @@
 # @next-community/adapter-vercel
 
+## 0.0.1-beta.25
+
+### Patch Changes
+
+- [#81](https://github.com/nextjs/adapter-vercel/pull/81) [`6ac41c9`](https://github.com/nextjs/adapter-vercel/commit/6ac41c9f0ae12a073ccce92252c1dc3cf8bd5ab5) Thanks [@timneutkens](https://github.com/timneutkens)! - Prevent i18n routing from adding or removing locale prefixes for API routes.
+
 ## 0.0.1-beta.24
 
 ### Patch Changes
